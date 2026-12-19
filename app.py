@@ -8,7 +8,7 @@ profile = st.sidebar.selectbox(
     ["Fresher", "Junior", "Mid-Level", "Senior", "Expert"]
 )
 st.title("AI Interview Assistant")
-st.caption("Launced by Guru")
+st.caption("Launced by Nikhil H O")
 st.caption("This application generates Questions and answers for interviews")
 role = st.selectbox("Job role",["Python Developer","ML Developer","Data Analyst","Software Engineer","DevOps Engineer","Network Engineer"])
 difficulty = st.selectbox("Difficulty",["beginner","intermediate","Advancer"])
